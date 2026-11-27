@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="28 real Black Friday and Cyber Monday deals, each price checked on 27 Nov 2026 at its store, with an honest signal for whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">Black Friday &middot; Cyber Monday 2026</p>
+  <h1>DealHound</h1>
+  <p class="tagline">Real deals, checked today. No inflated &ldquo;was&rdquo; prices, no guesses.</p>
+  <p class="stats"><span id="count"></span> &middot; <span id="total-saved"></span></p>
+  <p class="checked-line" id="checked"></p>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search a product or store&hellip; e.g. airpods" aria-label="Search deals">
+    <label>Category <select id="cat"></select></label>
+    <label>Store <select id="store"></select></label>
+    <label>Discount <select id="min"></select></label>
+    <label>Sort <select id="sort"></select></label>
+    <button id="clear" type="button">Clear</button>
+    <nav class="views" aria-label="Layout">
+      <a data-view="table" href="?view=table">Table</a>
+      <a data-view="cards" href="?view=cards">Cards</a>
+      <a data-view="ranked" href="?view=ranked">Ranked</a>
+    </nav>
+  </section>
+
+  <p class="how">
+    How to read a deal: <strong>New low</strong> means the cheapest price the sources have
+    recorded for it. <strong>Strong price</strong> is a deep, real cut. <strong>Routine sale</strong>
+    is a genuine discount, just a small or common one. Every deal names its store, its sale
+    price, its usual price, when it was checked, and the page where the price was read.
+  </p>
+
+  <div id="results"></div>
+  <div id="compare"></div>
+</main>
+
+<footer>
+  <h2>How these deals were checked</h2>
+  <p>Each price was read on 27 Nov 2026 from a deals page that names the store
+  (CNN Underscored, TradingView / Benzinga, TrendThread, DansDeals, ThatShoppingChick).
+  The &ldquo;View at&rdquo; link opens the store&rsquo;s own search for that product, so you can
+  confirm the price at checkout before you buy. Prices move all day on Black Friday:
+  if a store&rsquo;s price has moved since the check time, the store&rsquo;s price wins.</p>
+  <p>DealHound is an independent finder. It is not affiliated with Amazon, Walmart,
+  Target, Best Buy, B&amp;H Photo or Newegg, and it takes no commission on any link.</p>
+  <p class="fine">28 deals &middot; 6 stores &middot; 9 categories &middot; All prices in USD &middot;
+  Checked 27 Nov 2026, 15:35 WIB (08:35 UTC)</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
